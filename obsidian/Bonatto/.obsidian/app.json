@@ -1,1 +1,5 @@
-{}
+{
+  "defaultViewMode": "preview",
+  "livePreview": false,
+  "vimMode": true
+}

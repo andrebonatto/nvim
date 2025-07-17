@@ -11,13 +11,32 @@
             "id": "3c35284e201d19c0",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "Postgresql hot-standby.md",
+                "mode": "preview",
+                "source": true
+              },
               "icon": "lucide-file",
-              "title": "New tab"
+              "title": "Postgresql hot-standby"
+            }
+          },
+          {
+            "id": "6a298f28a94237d5",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Postgresql hot-standby.md",
+                "mode": "preview",
+                "source": true
+              },
+              "icon": "lucide-file",
+              "title": "Postgresql hot-standby"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -161,8 +180,11 @@
       "command-palette:Open command palette": false
     }
   },
-  "active": "3c35284e201d19c0",
+  "active": "6a298f28a94237d5",
   "lastOpenFiles": [
+    "Logon Automático Windows.md",
+    "SBA - Migração Emsys e AS.md",
+    "Postgresql hot-standby.md",
     "Welcome.md"
   ]
 }
