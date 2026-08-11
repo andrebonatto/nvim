@@ -118,6 +118,7 @@ return {
         -- tsserver will be automatically installed with mason and loaded with lspconfig
         tsserver = {},
         terraformls = {},
+        pyright = {},
       },
       -- you can do any additional lsp server setup here
       -- return true if you don't want this server to be setup with lspconfig
@@ -219,5 +220,13 @@ return {
         "tflint",
       },
     },
+  },
+
+  -- Configuração para corrigir o erro "unknown action: transform"
+  {
+    "ibhagwan/fzf-lua",
+    -- Mantenha isso para garantir que o plugin funcione bem
+    dependencies = { "nvim-tree/nvim-web-devicons" },
+    opts = {},
   },
 }
